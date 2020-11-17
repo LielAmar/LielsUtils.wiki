@@ -1,3 +1,4 @@
+## Adding Liel's Utils to your project
 To add Liel's Utils to your project, you need to add it to your maven dependencies as such:
 ```xml
 <!-- LielsUtils -->
